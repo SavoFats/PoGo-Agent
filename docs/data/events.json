@@ -506,18 +506,6 @@
     "first_seen": "2026-11-10T05:14:01.027366+00:00"
   },
   {
-    "id": "into-the-wild-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Into the Wild 2026",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/into-the-wild-2026/",
-    "pokemon": [],
-    "first_seen": "2026-11-15T00:31:31.323706+00:00"
-  },
-  {
     "id": "pokemon-go-wild-area-2026-global",
     "source": "leekduck",
     "type": "in-game",
