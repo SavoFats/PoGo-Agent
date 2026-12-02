@@ -36,18 +36,6 @@
     "first_seen": "2026-08-25T18:24:05.979883+00:00"
   },
   {
-    "id": "gbl-twilight-trails_great-league_ultra-league-mega-edition_2026-go-laic-cup",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Great League, Ultra League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-    "start": "2026-11-10T21:00:00.000Z",
-    "end": "2026-11-17T21:00:00.000Z",
-    "location": "global",
-    "url": "https://leekduck.com/events/gbl-twilight-trails_great-league_ultra-league-mega-edition_2026-go-laic-cup/",
-    "pokemon": [],
-    "first_seen": "2026-09-01T08:06:28.916067+00:00"
-  },
-  {
     "id": "gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup",
     "source": "leekduck",
     "type": "in-game",
@@ -183,30 +171,6 @@
         "shiny": true
       }
     ],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
-    "id": "twilight-wishes-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Twilight Wishes",
-    "start": "2026-11-24T10:00:00.000",
-    "end": "2026-11-30T20:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/twilight-wishes-2026/",
-    "pokemon": [],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
-    "id": "max-mondays-2026-11-30",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Dynamax Cryogonal during Max Monday",
-    "start": "2026-11-30T06:00:00.000",
-    "end": "2026-11-30T21:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-    "pokemon": [],
     "first_seen": "2026-10-19T21:51:15.584967+00:00"
   },
   {
@@ -494,18 +458,6 @@
     "first_seen": "2026-11-10T05:14:01.027366+00:00"
   },
   {
-    "id": "pokemon-go-wild-area-2026-global",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Pokémon GO Wild Area 2026: Global",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/pokemon-go-wild-area-2026-global/",
-    "pokemon": [],
-    "first_seen": "2026-11-17T05:43:18.810365+00:00"
-  },
-  {
     "id": "duolingo-timed-research-2026",
     "source": "leekduck",
     "type": "in-game",
@@ -516,18 +468,6 @@
     "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
     "pokemon": [],
     "first_seen": "2026-11-17T05:43:18.810365+00:00"
-  },
-  {
-    "id": "max-mondays-2026-11-16",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "[Canceled] Max Monday",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/max-mondays-2026-11-16/",
-    "pokemon": [],
-    "first_seen": "2026-11-18T00:12:38.721448+00:00"
   },
   {
     "id": "pokemon-latin-america-international-championships-2027-timed-research-twitch-drops",
