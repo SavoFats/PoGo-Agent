@@ -1329,5 +1329,17 @@
     "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
     "pokemon": [],
     "first_seen": "2026-12-04T03:43:13.733536+00:00"
+  },
+  {
+    "id": "chingling-hatch-day-2026",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Chingling Hatch Day",
+    "start": "2026-12-26T11:00:00.000",
+    "end": "2026-12-26T17:00:00.000",
+    "location": "global",
+    "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+    "pokemon": [],
+    "first_seen": "2026-12-04T14:08:25.954279+00:00"
   }
 ]
