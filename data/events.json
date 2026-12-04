@@ -52,8 +52,8 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-    "start": "2027-02-18T16:00:00.000Z",
-    "end": "2027-02-21T15:59:59.000Z",
+    "start": "2027-02-19T01:00:00.000Z",
+    "end": "2027-02-21T09:00:00.000Z",
     "location": "global",
     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
     "pokemon": [],
@@ -64,8 +64,8 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
-    "start": "2027-02-19T08:00:00.000Z",
-    "end": "2027-02-22T07:59:59.000Z",
+    "start": "2027-02-19T17:00:00.000Z",
+    "end": "2027-02-22T01:00:00.000Z",
     "location": "global",
     "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
     "pokemon": [],
@@ -76,8 +76,8 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Pokémon GO Tour: Alola - Global 2027",
-    "start": "2027-02-27T00:00:00.000",
-    "end": "2027-02-28T23:59:59.000",
+    "start": "2027-02-27T10:00:00.000",
+    "end": "2027-02-28T18:00:00.000",
     "location": "global",
     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
     "pokemon": [],
@@ -156,75 +156,6 @@
       {
         "name": "Noibat",
         "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
-    "id": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-    "start": "2026-11-16T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-    "pokemon": [
-      {
-        "name": "Tornadus (Incarnate)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_11.png",
-        "shiny": false
-      }
-    ],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
-    "id": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-    "start": "2026-11-25T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-    "pokemon": [
-      {
-        "name": "Deoxys (Normal)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11.png",
-        "shiny": true
-      },
-      {
-        "name": "Deoxys (Defense)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13.png",
-        "shiny": true
-      },
-      {
-        "name": "Deoxys (Attack)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12.png",
-        "shiny": true
-      },
-      {
-        "name": "Deoxys (Speed)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
-    "id": "mega-metagross-in-mega-raids-november-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Mega Metagross in Mega Raids",
-    "start": "2026-11-25T06:00:00.000",
-    "end": "2026-12-01T22:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-    "pokemon": [
-      {
-        "name": "Mega Metagross",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
         "shiny": true
       }
     ],
@@ -532,8 +463,8 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Regidrago Raid Hour",
-    "start": "2026-12-02T18:00:00.000",
-    "end": "2026-12-02T19:00:00.000",
+    "start": null,
+    "end": null,
     "location": "global",
     "url": "https://leekduck.com/events/raidhour20261202/",
     "pokemon": [],
@@ -1374,5 +1305,29 @@
     "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
     "pokemon": [],
     "first_seen": "2026-12-03T01:18:13.261326+00:00"
+  },
+  {
+    "id": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "start": "2027-02-19T09:00:00.000Z",
+    "end": "2027-02-21T11:00:00.000Z",
+    "location": "global",
+    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+    "pokemon": [],
+    "first_seen": "2026-12-04T03:43:13.733536+00:00"
+  },
+  {
+    "id": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+    "start": "2027-02-20T02:00:00.000Z",
+    "end": "2027-02-22T04:00:00.000Z",
+    "location": "global",
+    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+    "pokemon": [],
+    "first_seen": "2026-12-04T03:43:13.733536+00:00"
   }
 ]
