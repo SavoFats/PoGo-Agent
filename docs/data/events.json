@@ -377,46 +377,6 @@
     "first_seen": "2026-11-17T05:43:18.810365+00:00"
   },
   {
-    "id": "pokemonspotlighthour2026-11-19",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Grookey, Scorbunny, and Sobble Spotlight Hour",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/pokemonspotlighthour2026-11-19/",
-    "pokemon": [
-      {
-        "name": "Grookey",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-        "shiny": true
-      },
-      {
-        "name": "Scorbunny",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
-        "shiny": true
-      },
-      {
-        "name": "Sobble",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-11-21T01:52:44.951212+00:00"
-  },
-  {
-    "id": "minior-showers-leonids-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Minior Showers: Leonids 2026",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/minior-showers-leonids-2026/",
-    "pokemon": [],
-    "first_seen": "2026-11-21T01:52:44.951212+00:00"
-  },
-  {
     "id": "eternamax-eternatus-max-battles-2026",
     "source": "leekduck",
     "type": "in-game",
