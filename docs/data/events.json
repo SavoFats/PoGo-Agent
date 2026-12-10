@@ -24,18 +24,6 @@
     "first_seen": "2026-08-10T21:31:58.651459+00:00"
   },
   {
-    "id": "gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Ultra League, Master League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-    "start": "2026-11-18T21:00:00.000Z",
-    "end": "2026-11-25T21:00:00.000Z",
-    "location": "global",
-    "url": "https://leekduck.com/events/gbl-twilight-trails_ultra-league_master-league-mega-edition_2026-go-laic-cup/",
-    "pokemon": [],
-    "first_seen": "2026-09-01T08:06:28.916067+00:00"
-  },
-  {
     "id": "gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition",
     "source": "leekduck",
     "type": "in-game",
@@ -1022,36 +1010,6 @@
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
-    "id": "cresselia-darkrai-in-5-star-raid-battles-november-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Cresselia and Darkrai in 5-star Raid Battles",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/cresselia-darkrai-in-5-star-raid-battles-november-2026/",
-    "pokemon": [],
-    "first_seen": "2026-11-26T01:19:00.596572+00:00"
-  },
-  {
-    "id": "mega-banette-in-mega-raids-november-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Mega Banette in Mega Raids",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/mega-banette-in-mega-raids-november-2026/",
-    "pokemon": [
-      {
-        "name": "Mega Banette",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm354.fMEGA.icon.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-11-26T01:19:00.596572+00:00"
-  },
-  {
     "id": "pokemon-champions-celebration-event-2026",
     "source": "leekduck",
     "type": "in-game",
@@ -1223,5 +1181,29 @@
     "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
     "pokemon": [],
     "first_seen": "2026-12-04T14:08:25.954279+00:00"
+  },
+  {
+    "id": "max-mondays-2026-12-07",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Dynamax Deino during Max Monday",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+    "pokemon": [],
+    "first_seen": "2026-12-10T09:06:30.822477+00:00"
+  },
+  {
+    "id": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
+    "pokemon": [],
+    "first_seen": "2026-12-10T09:06:30.822477+00:00"
   }
 ]
