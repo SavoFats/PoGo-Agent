@@ -132,24 +132,6 @@
     "first_seen": "2026-10-02T00:20:18.946739+00:00"
   },
   {
-    "id": "pokemonspotlighthour2026-11-26",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Noibat Spotlight Hour",
-    "start": "2026-11-26T18:00:00.000",
-    "end": "2026-11-26T19:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/",
-    "pokemon": [
-      {
-        "name": "Noibat",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-10-19T21:51:15.584967+00:00"
-  },
-  {
     "id": "max-battle-day-december-2026",
     "source": "leekduck",
     "type": "in-game",
@@ -1073,30 +1055,6 @@
       }
     ],
     "first_seen": "2026-11-26T01:19:00.596572+00:00"
-  },
-  {
-    "id": "gigantamax-inteleon-max-battle-day-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Gigantamax Inteleon Max Battle Day",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-    "pokemon": [],
-    "first_seen": "2026-11-26T11:41:37.464457+00:00"
-  },
-  {
-    "id": "raidhour20261125",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/raidhour20261125/",
-    "pokemon": [],
-    "first_seen": "2026-11-27T03:22:16.646593+00:00"
   },
   {
     "id": "clefable-super-mega-raid-day-2026",
