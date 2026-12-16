@@ -1,17 +1,5 @@
 [
   {
-    "id": "example_event",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Example Event Template (Auto ToC Demo)",
-    "start": "2026-12-01T10:00:00.000",
-    "end": "2026-12-02T20:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/example_event/",
-    "pokemon": [],
-    "first_seen": "2026-06-25T21:28:02.639376+00:00"
-  },
-  {
     "id": "pokemon-go-tour-alola-kaohsiung-2027",
     "source": "leekduck",
     "type": "in-game",
