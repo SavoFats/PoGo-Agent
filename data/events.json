@@ -1358,5 +1358,23 @@
     "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
     "pokemon": [],
     "first_seen": "2026-12-18T08:58:55.491591+00:00"
+  },
+  {
+    "id": "pokemonspotlighthour2026-12-17",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Bergmite Spotlight Hour",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
+    "pokemon": [
+      {
+        "name": "Bergmite",
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
+        "shiny": true
+      }
+    ],
+    "first_seen": "2026-12-18T21:25:49.242600+00:00"
   }
 ]
