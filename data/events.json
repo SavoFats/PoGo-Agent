@@ -312,24 +312,6 @@
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
-    "id": "pokemonspotlighthour2026-12-17",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Bergmite Spotlight Hour",
-    "start": "2026-12-17T18:00:00.000",
-    "end": "2026-12-17T19:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-    "pokemon": [
-      {
-        "name": "Bergmite",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
     "id": "choose-your-path-daydream-destinations-2026-12-15",
     "source": "leekduck",
     "type": "in-game",
