@@ -48,18 +48,6 @@
     "first_seen": "2026-09-24T13:54:04.434199+00:00"
   },
   {
-    "id": "minior-showers-geminids-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Minior Showers: Geminids 2026",
-    "start": "2026-12-11T17:00:00.000",
-    "end": "2026-12-16T23:59:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-    "pokemon": [],
-    "first_seen": "2026-10-02T00:20:18.946739+00:00"
-  },
-  {
     "id": "minior-showers-eta-aquariids-2027",
     "source": "leekduck",
     "type": "in-game",
@@ -1340,5 +1328,29 @@
       }
     ],
     "first_seen": "2026-12-17T12:04:37.364741+00:00"
+  },
+  {
+    "id": "raidhour20261216",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Ho-Oh Raid Hour",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/raidhour20261216/",
+    "pokemon": [],
+    "first_seen": "2026-12-18T00:01:25.714803+00:00"
+  },
+  {
+    "id": "froslass-super-mega-raid-day-2027",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Froslass Super Mega Raid Day",
+    "start": "2027-01-09T14:00:00.000",
+    "end": "2027-01-09T17:00:00.000",
+    "location": "global",
+    "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+    "pokemon": [],
+    "first_seen": "2026-12-18T00:01:25.714803+00:00"
   }
 ]
