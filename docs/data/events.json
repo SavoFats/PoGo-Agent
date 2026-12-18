@@ -220,7 +220,7 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Pokémon GO and Duolingo Timed Research",
-    "start": "2026-11-17T10:00:00.000",
+    "start": "2026-11-17T01:00:00.000Z",
     "end": "2026-12-31T23:59:00.000",
     "location": "global",
     "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
@@ -1352,5 +1352,29 @@
     "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
     "pokemon": [],
     "first_seen": "2026-12-18T00:01:25.714803+00:00"
+  },
+  {
+    "id": "minior-showers-geminids-2026",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Minior Showers: Geminids 2026",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
+    "pokemon": [],
+    "first_seen": "2026-12-18T08:58:55.491591+00:00"
+  },
+  {
+    "id": "gigantamax-inteleon-max-battle-day-makeup",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+    "start": "2027-01-17T14:00:00.000",
+    "end": "2027-01-17T17:00:00.000",
+    "location": "global",
+    "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+    "pokemon": [],
+    "first_seen": "2026-12-18T08:58:55.491591+00:00"
   }
 ]
