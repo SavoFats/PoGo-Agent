@@ -1364,5 +1364,17 @@
     "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
     "pokemon": [],
     "first_seen": "2026-12-20T19:01:01.742209+00:00"
+  },
+  {
+    "id": "gigantamax-toxtricity-max-battle-day-2027",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Gigantamax Toxtricity Max Battle Day",
+    "start": "2027-01-23T14:00:00.000",
+    "end": "2027-01-23T17:00:00.000",
+    "location": "global",
+    "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+    "pokemon": [],
+    "first_seen": "2026-12-22T02:28:18.256809+00:00"
   }
 ]
