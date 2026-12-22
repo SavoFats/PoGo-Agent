@@ -288,30 +288,6 @@
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
-    "id": "choose-your-path-daydream-destinations-2026-12-15",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-    "start": "2026-12-15T10:00:00.000",
-    "end": "2026-12-21T20:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
-    "id": "max-mondays-2026-12-21",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Dynamax Alolan Sandshrew during Max Monday",
-    "start": "2026-12-21T06:00:00.000",
-    "end": "2026-12-21T21:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
     "id": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
     "source": "leekduck",
     "type": "in-game",
