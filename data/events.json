@@ -240,18 +240,6 @@
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
-    "id": "raidhour20261223",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Lugia Raid Hour",
-    "start": "2026-12-23T18:00:00.000",
-    "end": "2026-12-23T19:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/raidhour20261223/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
     "id": "pokemonspotlighthour2026-12-24",
     "source": "leekduck",
     "type": "in-game",
