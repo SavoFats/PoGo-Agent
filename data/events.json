@@ -216,18 +216,6 @@
     "first_seen": "2026-11-17T05:43:18.810365+00:00"
   },
   {
-    "id": "raidhour20261209",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-    "start": "2026-12-09T18:00:00.000",
-    "end": "2026-12-09T19:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/raidhour20261209/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
     "id": "unannounced-event-december-2026",
     "source": "leekduck",
     "type": "in-game",
@@ -1292,5 +1280,53 @@
     "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
     "pokemon": [],
     "first_seen": "2026-12-23T00:52:32.989185+00:00"
+  },
+  {
+    "id": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+    "pokemon": [],
+    "first_seen": "2026-12-24T01:00:10.953095+00:00"
+  },
+  {
+    "id": "ho-oh-in-5-star-raid-battles-december-2026",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Ho-Oh in 5-star Raid Battles",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+    "pokemon": [
+      {
+        "name": "Ho-Oh",
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+        "shiny": true
+      }
+    ],
+    "first_seen": "2026-12-24T01:00:10.953095+00:00"
+  },
+  {
+    "id": "mega-skarmory-in-mega-raids-december-2026",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Mega Skarmory in Mega Raids",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+    "pokemon": [
+      {
+        "name": "Mega Skarmory",
+        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
+        "shiny": true
+      }
+    ],
+    "first_seen": "2026-12-24T01:00:10.953095+00:00"
   }
 ]
