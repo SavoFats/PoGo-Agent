@@ -627,24 +627,6 @@
     "first_seen": "2026-12-04T14:08:25.954279+00:00"
   },
   {
-    "id": "pokemonspotlighthour2026-12-10",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Starly Spotlight Hour",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-    "pokemon": [
-      {
-        "name": "Starly",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-        "shiny": true
-      }
-    ],
-    "first_seen": "2026-12-13T05:45:26.055681+00:00"
-  },
-  {
     "id": "max-mondays-2027-01-04",
     "source": "leekduck",
     "type": "in-game",
