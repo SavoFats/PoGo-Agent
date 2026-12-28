@@ -1274,5 +1274,17 @@
       }
     ],
     "first_seen": "2026-12-26T09:14:54.902861+00:00"
+  },
+  {
+    "id": "chingling-hatch-day-2026",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Chingling Hatch Day",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+    "pokemon": [],
+    "first_seen": "2026-12-28T10:37:16.195934+00:00"
   }
 ]
