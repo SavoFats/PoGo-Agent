@@ -228,30 +228,6 @@
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
-    "id": "winter-holiday-2026",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Winter Holiday 2026",
-    "start": "2026-12-22T10:00:00.000",
-    "end": "2026-12-28T20:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/winter-holiday-2026/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
-    "id": "max-mondays-2026-12-28",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Dynamax Magikarp during Max Monday",
-    "start": "2026-12-28T06:00:00.000",
-    "end": "2026-12-28T21:00:00.000",
-    "location": "global",
-    "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-    "pokemon": [],
-    "first_seen": "2026-11-25T03:52:05.255991+00:00"
-  },
-  {
     "id": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
     "source": "leekduck",
     "type": "in-game",
@@ -415,23 +391,7 @@
     "end": "2027-01-05T22:00:00.000",
     "location": "global",
     "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-    "pokemon": [
-      {
-        "name": "Tornadus (Therian)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
-        "shiny": true
-      },
-      {
-        "name": "Thundurus (Therian)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
-        "shiny": true
-      },
-      {
-        "name": "Landorus (Therian)",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
-        "shiny": true
-      }
-    ],
+    "pokemon": [],
     "first_seen": "2026-11-25T03:52:05.255991+00:00"
   },
   {
@@ -837,23 +797,7 @@
     "end": "2027-01-26T22:00:00.000",
     "location": "global",
     "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
-    "pokemon": [
-      {
-        "name": "Raikou",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
-        "shiny": true
-      },
-      {
-        "name": "Entei",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
-        "shiny": true
-      },
-      {
-        "name": "Suicune",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
-        "shiny": true
-      }
-    ],
+    "pokemon": [],
     "first_seen": "2026-12-16T05:23:39.606144+00:00"
   },
   {
@@ -931,13 +875,7 @@
     "end": "2027-02-02T22:00:00.000",
     "location": "global",
     "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
-    "pokemon": [
-      {
-        "name": "Reshiram",
-        "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
-        "shiny": true
-      }
-    ],
+    "pokemon": [],
     "first_seen": "2026-12-16T05:23:39.606144+00:00"
   },
   {
@@ -969,8 +907,8 @@
     "source": "leekduck",
     "type": "in-game",
     "title": "Holiday Gift Timed Research",
-    "start": "2026-12-25T00:00:00.000",
-    "end": "2026-12-28T20:00:00.000",
+    "start": null,
+    "end": null,
     "location": "global",
     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
     "pokemon": [],
