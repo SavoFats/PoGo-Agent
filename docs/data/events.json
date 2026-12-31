@@ -1188,5 +1188,17 @@
     "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
     "pokemon": [],
     "first_seen": "2026-12-30T20:58:26.036138+00:00"
+  },
+  {
+    "id": "holiday-gift-timed-research",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Holiday Gift Timed Research",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+    "pokemon": [],
+    "first_seen": "2026-12-31T01:29:58.529480+00:00"
   }
 ]
