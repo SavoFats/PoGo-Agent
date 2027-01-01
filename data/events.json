@@ -855,18 +855,6 @@
     "first_seen": "2026-12-16T16:28:52.953404+00:00"
   },
   {
-    "id": "raidhour20261216",
-    "source": "leekduck",
-    "type": "in-game",
-    "title": "Ho-Oh Raid Hour",
-    "start": null,
-    "end": null,
-    "location": "global",
-    "url": "https://leekduck.com/events/raidhour20261216/",
-    "pokemon": [],
-    "first_seen": "2026-12-18T00:01:25.714803+00:00"
-  },
-  {
     "id": "froslass-super-mega-raid-day-2027",
     "source": "leekduck",
     "type": "in-game",
@@ -1117,5 +1105,17 @@
     "url": "https://leekduck.com/events/holiday-gift-timed-research/",
     "pokemon": [],
     "first_seen": "2026-12-31T01:29:58.529480+00:00"
+  },
+  {
+    "id": "raidhour20261230",
+    "source": "leekduck",
+    "type": "in-game",
+    "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+    "start": null,
+    "end": null,
+    "location": "global",
+    "url": "https://leekduck.com/events/raidhour20261230/",
+    "pokemon": [],
+    "first_seen": "2027-01-01T01:44:40.101413+00:00"
   }
 ]
